@@ -120,6 +120,12 @@
       .nav-cta { display: inline-block; text-align: center; }
     }
       ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
+    /* Simulador en la cabecera */
+    .cta-virtual { display: block; width: fit-content; max-width: 100%; background: var(--vd); color: #fff; padding: 1rem 1.5rem; border-radius: var(--rl); box-shadow: var(--s2); margin: 0 0 1.75rem; transition: background var(--t), transform var(--t); }
+    .cta-virtual:hover { background: var(--vm); transform: translateY(-2px); }
+    .cta-virtual strong { display: block; font-family: var(--fd); font-size: 1.5rem; font-weight: 600; line-height: 1.25; }
+    .cta-virtual span { display: block; font-size: .92rem; color: var(--vmu); margin-top: .25rem; }
+    @media (max-width: 640px) { .hero-txt { padding: 2.5rem 1.5rem 2rem !important; } }
   </style>
 
   <meta property="og:title" content="EcoCristal — Terrarios cerrados y plantas de interior" />
@@ -167,7 +173,7 @@
     <div style="position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 80% 50%,rgba(143,184,154,.18),transparent 70%),radial-gradient(ellipse 40% 40% at 20% 80%,rgba(74,124,89,.12),transparent 60%);pointer-events:none;"></div>
     <div style="position:absolute;inset:0;background-image:radial-gradient(circle,rgba(45,90,61,.08) 1px,transparent 1px);background-size:28px 28px;pointer-events:none;"></div>
 
-    <div style="display:flex;flex-direction:column;justify-content:center;padding:6rem 4rem;position:relative;z-index:2;">
+    <div class="hero-txt" style="display:flex;flex-direction:column;justify-content:center;padding:6rem 4rem;position:relative;z-index:2;">
       <div style="display:inline-flex;align-items:center;gap:.5rem;background:var(--vn);border:1px solid var(--vmu);color:var(--vd);font-size:.75rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;padding:.35rem .9rem;border-radius:100px;margin-bottom:2rem;width:fit-content;">
         <span style="width:6px;height:6px;background:var(--vs);border-radius:50%;display:inline-block;"></span>
         Experiencia real · Fotos propias · 2026
@@ -175,6 +181,10 @@
       <h1 style="font-family:var(--fd);font-size:clamp(2.8rem,5vw,4.5rem);font-weight:300;line-height:1.1;color:var(--vd);letter-spacing:-.01em;margin-bottom:1.5rem;">
         Terrarios cerrados y <em style="font-style:italic;color:var(--vs);">huerto en casa</em>, con fotos reales
       </h1>
+      <a href="terrario-virtual.html" class="cta-virtual">
+        <strong>¿Cuántos días aguantaría tu terrario?</strong>
+        <span>Pruébalo gratis en el simulador 3D →</span>
+      </a>
       <p style="font-size:1.05rem;color:var(--tm);max-width:480px;margin-bottom:2.5rem;line-height:1.8;">
         Guías paso a paso de lo que hago en mis propios terrarios y en mi minihuerto: qué funciona, qué no y los errores que cometí por el camino. Con fotos propias siempre que puedo.
       </p>
@@ -242,6 +252,28 @@
             <h3>Terrario virtual: ¿cuántos días aguanta el tuyo?</h3>
             <p>Elige el tarro, las plantas y la luz, ponle tapa y mira en 3D cómo el agua se evapora, empaña el cristal y vuelve a caer.</p>
             <div class="card-foot"><a href="terrario-virtual.html">Probar el simulador →</a></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-thumb">
+            <img src="img/thumbs/Terrario-indice.webp" width="480" height="640" alt="Terrario cerrado en un tarro con tapa de corcho" loading="lazy" decoding="async">
+            <span class="card-tag">Para el cole</span>
+          </div>
+          <div class="card-body">
+            <h3>Experimento del ciclo del agua en un tarro</h3>
+            <p>Una maqueta viva para primaria y ESO: paso a paso, qué observar, versión rápida en bolsa y ficha para imprimir.</p>
+            <div class="card-foot"><a href="experimento-ciclo-del-agua.html">Leer artículo →</a></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-thumb">
+            <img src="img/thumbs/Terrario2.webp" width="480" height="640" alt="Frasco con tapa de madera con piedras, tierra y plantas" loading="lazy" decoding="async">
+            <span class="card-tag">Para el cole</span>
+          </div>
+          <div class="card-body">
+            <h3>Cómo hacer un ecosistema en un frasco</h3>
+            <p>Montaje por capas, qué seres vivos poner y cómo llevar un diario de observación para presentarlo en clase.</p>
+            <div class="card-foot"><a href="ecosistema-en-un-frasco.html">Leer artículo →</a></div>
           </div>
         </article>
         <article class="card reveal">

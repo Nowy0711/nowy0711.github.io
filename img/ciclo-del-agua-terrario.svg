@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif">
+  <title>El ciclo del agua en un tarro cerrado: evaporación, transpiración, condensación, precipitación e infiltración</title>
+  <rect width="900" height="640" rx="16" fill="#f7f5f0"/>
+
+  <!-- Sol -->
+  <g stroke="#d9a21b" stroke-width="6" stroke-linecap="round">
+    <line x1="92" y1="24" x2="92" y2="40"/><line x1="92" y1="128" x2="92" y2="144"/>
+    <line x1="32" y1="84" x2="48" y2="84"/><line x1="136" y1="84" x2="152" y2="84"/>
+    <line x1="50" y1="42" x2="61" y2="53"/><line x1="123" y1="115" x2="134" y2="126"/>
+    <line x1="134" y1="42" x2="123" y2="53"/><line x1="61" y1="115" x2="50" y2="126"/>
+  </g>
+  <circle cx="92" cy="84" r="32" fill="#f2c230"/>
+  <text x="166" y="80" font-size="20" font-weight="700" fill="#1e3a2f">El Sol</text>
+  <text x="166" y="104" font-size="18" fill="#3d4f3a">da la energía</text>
+
+  <!-- Tapa y tarro -->
+  <rect x="362" y="70" width="176" height="42" rx="8" fill="#d9bd8f" stroke="#1e3a2f" stroke-width="4"/>
+  <path d="M374 112 L374 148 C374 182 300 182 300 232 L300 558 Q300 590 332 590 L568 590 Q600 590 600 558 L600 232 C600 182 526 182 526 148 L526 112 Z" fill="#dbeef4" fill-opacity="0.45" stroke="#1e3a2f" stroke-width="5"/>
+
+  <!-- Drenaje -->
+  <path d="M303 520 L597 520 L597 558 Q597 587 568 587 L332 587 Q303 587 303 558 Z" fill="#e4e0d5"/>
+  <g fill="#fdfcf8" stroke="#a9a493" stroke-width="2">
+    <circle cx="325" cy="540" r="11"/><circle cx="352" cy="562" r="13"/><circle cx="384" cy="541" r="12"/><circle cx="414" cy="564" r="11"/>
+    <circle cx="444" cy="542" r="13"/><circle cx="478" cy="563" r="12"/><circle cx="508" cy="541" r="11"/><circle cx="540" cy="562" r="13"/><circle cx="573" cy="541" r="12"/>
+  </g>
+
+  <!-- Tierra -->
+  <path d="M303 428 Q350 416 400 428 T500 428 T597 424 L597 520 L303 520 Z" fill="#8f6f4f"/>
+  <g fill="#6f533a">
+    <circle cx="336" cy="466" r="5"/><circle cx="392" cy="494" r="4"/><circle cx="432" cy="458" r="5"/><circle cx="498" cy="488" r="5"/><circle cx="560" cy="466" r="4"/><circle cx="370" cy="448" r="3"/><circle cx="470" cy="506" r="4"/>
+  </g>
+
+  <!-- Musgo y planta -->
+  <g fill="#5f8f52">
+    <circle cx="398" cy="426" r="16"/><circle cx="420" cy="422" r="20"/><circle cx="446" cy="428" r="15"/><circle cx="502" cy="426" r="14"/><circle cx="522" cy="429" r="11"/>
+  </g>
+  <path d="M458 428 C456 390 462 350 456 300" fill="none" stroke="#2d5a3d" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#8fb89a" stroke="#2d5a3d" stroke-width="3">
+    <path d="M458 382 C425 388 404 366 402 346 C430 340 456 356 458 382 Z"/>
+    <path d="M458 362 C488 372 516 352 520 330 C490 320 462 336 458 362 Z"/>
+    <path d="M456 306 C434 292 434 266 448 246 C470 262 474 288 456 306 Z"/>
+  </g>
+
+  <!-- 1 Evaporacion -->
+  <g fill="none" stroke="#1f6d8f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M352 408 C340 390 364 374 352 356 C340 338 364 322 352 300"/>
+    <path d="M340 314 L352 298 L364 314"/>
+    <!-- 2 Transpiracion -->
+    <path d="M512 310 C502 294 522 282 512 266 C502 250 522 240 512 226"/>
+    <path d="M500 239 L512 224 L524 239"/>
+    <!-- 4 Precipitacion -->
+    <path d="M564 258 L564 370"/>
+    <path d="M552 354 L564 372 L576 354"/>
+    <!-- 5 Infiltracion -->
+    <path d="M546 448 L546 500"/>
+    <path d="M534 486 L546 502 L558 486" />
+  </g>
+
+  <!-- 3 Condensacion: gotas en el cristal -->
+  <g fill="#a9d6ea" stroke="#1f6d8f" stroke-width="2.5">
+    <circle cx="318" cy="250" r="9"/><circle cx="324" cy="280" r="7"/><circle cx="314" cy="308" r="6"/><circle cx="336" cy="224" r="7"/><circle cx="356" cy="204" r="8"/><circle cx="386" cy="176" r="6"/><circle cx="342" cy="262" r="5"/>
+  </g>
+  <g fill="#a9d6ea" stroke="#1f6d8f" stroke-width="2.5">
+    <path d="M582 268 q10 16 0 22 q-10 -6 0 -22 Z"/><path d="M546 300 q10 16 0 22 q-10 -6 0 -22 Z"/><path d="M580 336 q10 16 0 22 q-10 -6 0 -22 Z"/>
+  </g>
+
+  <!-- Numeros -->
+  <g fill="#1e3a2f">
+    <circle cx="384" cy="358" r="19"/><circle cx="482" cy="224" r="19"/><circle cx="356" cy="244" r="19"/><circle cx="564" cy="396" r="19"/><circle cx="514" cy="474" r="19"/>
+  </g>
+  <g fill="#fff" font-size="21" font-weight="700" text-anchor="middle">
+    <text x="384" y="365">1</text><text x="482" y="231">2</text><text x="356" y="251">3</text><text x="564" y="403">4</text><text x="514" y="481">5</text>
+  </g>
+
+  <!-- Rotulos -->
+  <g stroke="#7d8f78" stroke-width="2" stroke-dasharray="5 5" fill="none">
+    <path d="M337 244 L266 244"/>
+    <path d="M365 358 L266 358"/>
+    <path d="M501 224 L632 206"/>
+    <path d="M583 396 L632 368"/>
+    <path d="M533 474 L632 500"/>
+  </g>
+  <g fill="#1e3a2f" font-size="22" font-weight="700">
+    <text x="24" y="238">3. Condensación</text>
+    <text x="24" y="352">1. Evaporación</text>
+    <text x="642" y="200">2. Transpiración</text>
+    <text x="642" y="362">4. Precipitación</text>
+    <text x="642" y="494">5. Infiltración</text>
+  </g>
+  <g fill="#3d4f3a" font-size="17">
+    <text x="24" y="264">El vapor toca el cristal</text>
+    <text x="24" y="286">y se convierte en gotas</text>
+    <text x="24" y="378">El agua de la tierra</text>
+    <text x="24" y="400">pasa a vapor</text>
+    <text x="642" y="226">Las plantas sueltan</text>
+    <text x="642" y="248">vapor por las hojas</text>
+    <text x="642" y="388">Las gotas resbalan</text>
+    <text x="642" y="410">y caen otra vez</text>
+    <text x="642" y="520">El agua vuelve a</text>
+    <text x="642" y="542">entrar en la tierra</text>
+  </g>
+
+  <text x="876" y="620" font-size="16" text-anchor="end" fill="#6b7f67">ecocristal.es</text>
+</svg>
